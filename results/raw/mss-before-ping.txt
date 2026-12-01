@@ -1,0 +1,5 @@
+PING 10.2.0.10 (10.2.0.10) 1393(1421) bytes of data.
+
+--- 10.2.0.10 ping statistics ---
+3 packets transmitted, 0 received, 100% packet loss, time 2047ms
+
